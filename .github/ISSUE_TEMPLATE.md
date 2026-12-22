@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 21, 2026
+title: Latest 15 Papers - December 22, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,21 +7,21 @@ labels: documentation
 ## LLM Agents
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](https://arxiv.org/abs/2612.31328v1)** | 2026-12-18 |  |
-| **[LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions](https://arxiv.org/abs/2612.31206v1)** | 2026-12-18 | <details><summary>19 pa...</summary><p>19 pages, 6 tables, 5 figures, under review</p></details> |
-| **[Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance](https://arxiv.org/abs/2612.31188v1)** | 2026-12-18 | <details><summary>37 pa...</summary><p>37 pages, 7 figures, 23 tables. Code, synthetic data and run records: https://doi.org/10.5281/zenodo.25072335K.4.1; D.4.6; H.2.7</p></details> |
-| **[Evidence-Guided Scientific Agents for Molecular Photophysics](https://arxiv.org/abs/2612.31142v1)** | 2026-12-18 | <details><summary>36 pa...</summary><p>36 pages, 5 figures, 8 tables</p></details> |
-| **[ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback](https://arxiv.org/abs/2612.31059v1)** | 2026-12-18 | <details><summary>18 pa...</summary><p>18 pages, 9 figures. Project: https://execworld.github.io/</p></details> |
-| **[Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](https://arxiv.org/abs/2612.31030v1)** | 2026-12-18 | <details><summary>20 pa...</summary><p>20 pages, 3 figures, 4 tables, followed by 16 pages of supplementary material. Submitted to SoftwareX. Code: https://github.com/HUN-REN-AI1Science/syxplain ; data: https://doi.org/10.5281/zenodo.24755394</p></details> |
-| **[LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information](https://arxiv.org/abs/2612.30988v1)** | 2026-12-18 | <details><summary>6 pag...</summary><p>6 pages, 1 figure, Submitted to INCOM 2027</p></details> |
-| **[Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs](https://arxiv.org/abs/2612.30879v1)** | 2026-12-18 | <details><summary>6 pag...</summary><p>6 pages, 1 figure, 1 table. Lean proofs: https://github.com/lucamu/pfv-adders-lean</p></details> |
-| **[Obligo: Serving Hybrid LLM Agents via Recovery Obligations](https://arxiv.org/abs/2612.30793v1)** | 2026-12-18 | <details><summary>23 pa...</summary><p>23 pages, 5 figures, 21 tables</p></details> |
-| **[Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence](https://arxiv.org/abs/2612.30761v1)** | 2026-12-18 |  |
-| **[THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules](https://arxiv.org/abs/2612.30616v1)** | 2026-12-18 |  |
-| **[Co-Authoring Interactive 3D Scenes with LLM Agents: Editable Layout Plans and Behavior Nodes in a Running Scene](https://arxiv.org/abs/2612.30598v1)** | 2026-12-18 | <details><summary>9 pag...</summary><p>9 pages, 4 figures, 1 table. Project website: https://setpiece-project.github.io/</p></details> |
-| **[When What to Model Is Unclear: Developing Social Simulations for Wicked Policy Problems](https://arxiv.org/abs/2612.30558v1)** | 2026-12-18 | <details><summary>Accep...</summary><p>Accepted to the 2027 CHI Conference on Human Factors in Computing Systems (CHI '27)</p></details> |
-| **[Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](https://arxiv.org/abs/2612.30413v1)** | 2026-12-18 |  |
-| **[Mind the Gap: A Deployed Multi-Agent System for Documentation Maintenance](https://arxiv.org/abs/2611.23142v3)** | 2026-12-18 | <details><summary>Accep...</summary><p>Accepted at IAAI-27 (Innovative Applications of Artificial Intelligence, co-located with AAAI-27), Emerging Applications track. Extended version with appendix. 13 pages (6-page body plus appendix and references), 2 figures, 6 tables</p></details> |
+| **[ClarifyVA: Uncertainty-Aware Proactive Clarification for Human-LLM Agent Collaborative Visual Analytics](https://arxiv.org/abs/2612.34785v1)** | 2026-12-21 | <details><summary>11 pa...</summary><p>11 pages, 7 figures. Accepted to the IEEE PacificVis 2027 TVCG Journal Track</p></details> |
+| **[Shepherd: Enabling Programmable Meta-Agents via Reversible Agentic Execution Traces](https://arxiv.org/abs/2605.10913v4)** | 2026-12-21 | <details><summary>51 pa...</summary><p>51 pages, 19 figures, 14 tables</p></details> |
+| **[Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization](https://arxiv.org/abs/2612.34655v1)** | 2026-12-21 | <details><summary>Code ...</summary><p>Code and Data: https://github.com/NineAbyss/BG-100</p></details> |
+| **[DUCTILE: Agentic LLM Orchestration of Engineering Analysis in Product Development Practice](https://arxiv.org/abs/2603.10249v3)** | 2026-12-21 | <details><summary>23 pa...</summary><p>23 pages (cover page + paper), including supplemental material. 9 Figures. Final version published in the Journal of Mechanical Design, DOI: 10.1115/1.4072279</p></details> |
+| **[Where Should Agent Experience Live? Exclusive Channel Allocation for LLM Agent Co-Optimization](https://arxiv.org/abs/2612.34481v1)** | 2026-12-21 |  |
+| **[Co-Optimizing Compute and Network for Fast KV Cache Migration Across LLM Agents](https://arxiv.org/abs/2612.34363v1)** | 2026-12-21 |  |
+| **[KMAP-E: A Knowledge-Graph Controlled LLM Peer Learning System with Evidence Traces](https://arxiv.org/abs/2612.34283v1)** | 2026-12-21 |  |
+| **[RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory](https://arxiv.org/abs/2612.34253v1)** | 2026-12-21 | Under review |
+| **[Beyond Corrective Content: Social Hypergraphs for Misinformation Intervention](https://arxiv.org/abs/2612.34220v1)** | 2026-12-21 | <details><summary>31 pa...</summary><p>31 pages, 12 figures, 32 tables (including appendices)</p></details> |
+| **[SOLM: Self-Organizing Lattice Memory for LLM Agents](https://arxiv.org/abs/2612.34169v1)** | 2026-12-21 |  |
+| **[Tool-Augmented Fetal Ultrasound Interpretation with Multi-Agent Orchestration](https://arxiv.org/abs/2605.25357v3)** | 2026-12-21 |  |
+| **[Task-Oriented Learning of Dynamic Communication Graphs for Multi-Round LLM Agents](https://arxiv.org/abs/2602.03688v3)** | 2026-12-21 |  |
+| **[Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents](https://arxiv.org/abs/2612.34056v1)** | 2026-12-21 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027</p></details> |
+| **[Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving](https://arxiv.org/abs/2612.29390v2)** | 2026-12-21 | <details><summary>195 p...</summary><p>195 pages, 8 figures. v2 clarifies the stability and recovery claims and expands the fleet analysis with matched-arrival latency, unfinished sessions, and deadline tradeoffs across routing policies. This paper builds on Inside the Trap (arXiv:2611.08902), extending the analysis to stability limits and admission control. Code: https://github.com/AkshatValse/prefix-cache-thrashing</p></details> |
+| **[T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory](https://arxiv.org/abs/2612.34037v1)** | 2026-12-21 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027</p></details> |
 
 ## Medical Large Language Models
 | **Title** | **Date** | **Comment** |
@@ -45,21 +45,21 @@ labels: documentation
 ## Large Language Models
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](https://arxiv.org/abs/2612.31328v1)** | 2026-12-18 |  |
-| **[SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution](https://arxiv.org/abs/2612.10198v2)** | 2026-12-18 |  |
-| **[El Agente Gráfico: A Semantic Execution Runtime for Scientific Agents](https://arxiv.org/abs/2602.17902v3)** | 2026-12-18 |  |
-| **[LARVAE: Lightweight Aligned Residual Variational Autoencoders](https://arxiv.org/abs/2612.31244v1)** | 2026-12-18 | <details><summary>8 pag...</summary><p>8 pages, 4 figures, 2 tables. Code: https://github.com/LevonnPapikyan/adapter-residual-vae</p></details> |
-| **[LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions](https://arxiv.org/abs/2612.31206v1)** | 2026-12-18 | <details><summary>19 pa...</summary><p>19 pages, 6 tables, 5 figures, under review</p></details> |
-| **[Easy Scaling with Batched Transformers](https://arxiv.org/abs/2612.31170v1)** | 2026-12-18 | 28 pages, 6 figures |
-| **[AI Negotiators on eBay: Market Data versus General Intelligence](https://arxiv.org/abs/2612.31168v1)** | 2026-12-18 | 53 pages, 8 figures |
-| **[Villanova-2B: European Open Multilingual and Multimodal Language Models](https://arxiv.org/abs/2612.31152v1)** | 2026-12-18 | <details><summary>16 pa...</summary><p>16 pages, 11 tables. CLiC-it 2026: Twelfth Italian Conference on Computational Linguistics, September 14-16, 2026, Palermo, Italy</p></details> |
-| **[PolyClone: Probe-Anchored Multi-Domain Model Extraction](https://arxiv.org/abs/2612.31139v1)** | 2026-12-18 | <details><summary>15 pa...</summary><p>15 pages, 4 figures, 2 tables</p></details> |
-| **[CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions](https://arxiv.org/abs/2612.31127v1)** | 2026-12-18 | <details><summary>Paper...</summary><p>Paper submitted to the Knowledge Engineering Review for revision</p></details> |
-| **[Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models](https://arxiv.org/abs/2612.18866v2)** | 2026-12-18 |  |
-| **[Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving](https://arxiv.org/abs/2612.31105v1)** | 2026-12-18 |  |
-| **[Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference](https://arxiv.org/abs/2612.31103v1)** | 2026-12-18 |  |
-| **[Small fine-tuned language models can be used to infer hidden personal information from people](https://arxiv.org/abs/2612.31094v1)** | 2026-12-18 |  |
-| **[Enhancing LLM-Based Code Translation with Calibrated Multi-Semantic Representations](https://arxiv.org/abs/2606.11863v2)** | 2026-12-18 |  |
+| **[IG-Search: Step-Level Information Gain Rewards for Search-Augmented Reasoning](https://arxiv.org/abs/2604.15148v2)** | 2026-12-21 | Missing Data |
+| **[Autonomous Data Gathering with Radio Occupancy Planner](https://arxiv.org/abs/2612.34802v1)** | 2026-12-21 |  |
+| **[Conditional Gains from Large Language Model Responses in Estimating Depressive Symptoms among Older Adults](https://arxiv.org/abs/2612.34799v1)** | 2026-12-21 |  |
+| **[ClarifyVA: Uncertainty-Aware Proactive Clarification for Human-LLM Agent Collaborative Visual Analytics](https://arxiv.org/abs/2612.34785v1)** | 2026-12-21 | <details><summary>11 pa...</summary><p>11 pages, 7 figures. Accepted to the IEEE PacificVis 2027 TVCG Journal Track</p></details> |
+| **[Affordance-R1: Reinforcement Learning for Generalizable Affordance Reasoning in Multimodal Large Language Model](https://arxiv.org/abs/2508.06206v6)** | 2026-12-21 | AAAI 2026 Oral |
+| **[JevAgent: Bringing Decision Models into Agent Systems](https://arxiv.org/abs/2612.26255v2)** | 2026-12-21 |  |
+| **[Third-Person Imitation without Paired Data via Grounded Subtasks and a Stage-Level World Model](https://arxiv.org/abs/2612.34746v1)** | 2026-12-21 | <details><summary>11 pa...</summary><p>11 pages, 5 figures, 5 tables</p></details> |
+| **[Continual Learning from a Year of News: How Data Exposure Shapes Fact Acquisition and Forgetting in LLMs](https://arxiv.org/abs/2612.34737v1)** | 2026-12-21 |  |
+| **[From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment](https://arxiv.org/abs/2612.21545v2)** | 2026-12-21 |  |
+| **[Guideline Induction from Disagreement for Hate Speech Classification](https://arxiv.org/abs/2612.34692v1)** | 2026-12-21 |  |
+| **[Constrained Decoding: Harmful or Beneficial? Revisiting Its Impact on LLM Performance](https://arxiv.org/abs/2610.35328v2)** | 2026-12-21 |  |
+| **[SeLMRoute: Probabilistic Semantic Evidence for Large Language Model Routing](https://arxiv.org/abs/2609.34736v2)** | 2026-12-21 |  |
+| **[Hybrid Semantic Structural Retrieval for In-Context Learning in LLM-Based Software Vulnerability Detection](https://arxiv.org/abs/2612.34677v1)** | 2026-12-21 | 18 pages, 6 figures |
+| **[Semantic Drift and Operator Control Stability in Reasoning-Class Decision Support Systems](https://arxiv.org/abs/2607.09790v2)** | 2026-12-21 | <details><summary>v2: R...</summary><p>v2: Revised manuscript, expanded theoretical framework and experimental analysis, updated figures (10 pages, 1 figure, 1 table)</p></details> |
+| **[Attention Meets Artifacts: Bi-level Temporal Re-Alignment for AIGV Detection](https://arxiv.org/abs/2612.34654v1)** | 2026-12-21 | <details><summary>Accep...</summary><p>Accepted to ICLR 2027</p></details> |
 
 ## Medical reasoning
 | **Title** | **Date** | **Comment** |
